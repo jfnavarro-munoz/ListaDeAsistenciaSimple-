@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>LIsta Nombre</title>
+</head>
+<body>
+
+<h1>LIsta de Participantes</h1>
+<form onsubmit="return false">
+<label>Añadir persona:
+<input type="text" name="persona" id="entrada" > 
+</label>
+<br>
+<label>Acepta nuestra condiciones
+<input type="checkbox" name="valida" id="validacion" onchange="validaciono()">
+</label>
+<br>
+<input type="submit" onclick="anyadirPersona()" id="boton" disabled>
+ </form>
+<ul  id="lista">
+
+</ul>
+
+<script src="javascript.js"></script>
+</body>
+</html>
